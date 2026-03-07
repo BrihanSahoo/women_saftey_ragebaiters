@@ -1,0 +1,13 @@
+/Volumes/Brihan_ssd/hackathonBackend/src/main/java/com/example/hackathonBackend/HackathonBackendApplication.java
+/Volumes/Brihan_ssd/hackathonBackend/src/main/java/com/example/hackathonBackend/config/MongoConfig.java
+/Volumes/Brihan_ssd/hackathonBackend/src/main/java/com/example/hackathonBackend/config/WebSocketConfig.java
+/Volumes/Brihan_ssd/hackathonBackend/src/main/java/com/example/hackathonBackend/controller/ChatController.java
+/Volumes/Brihan_ssd/hackathonBackend/src/main/java/com/example/hackathonBackend/controller/UserController.java
+/Volumes/Brihan_ssd/hackathonBackend/src/main/java/com/example/hackathonBackend/dto/AddFriendsDto.java
+/Volumes/Brihan_ssd/hackathonBackend/src/main/java/com/example/hackathonBackend/dto/DeleteUserDto.java
+/Volumes/Brihan_ssd/hackathonBackend/src/main/java/com/example/hackathonBackend/dto/LoginRequestDto.java
+/Volumes/Brihan_ssd/hackathonBackend/src/main/java/com/example/hackathonBackend/entity/UserEntity.java
+/Volumes/Brihan_ssd/hackathonBackend/src/main/java/com/example/hackathonBackend/health/HealthCheck.java
+/Volumes/Brihan_ssd/hackathonBackend/src/main/java/com/example/hackathonBackend/repository/UserRepository.java
+/Volumes/Brihan_ssd/hackathonBackend/src/main/java/com/example/hackathonBackend/services/GeminiChatService.java
+/Volumes/Brihan_ssd/hackathonBackend/src/main/java/com/example/hackathonBackend/services/UserService.java
