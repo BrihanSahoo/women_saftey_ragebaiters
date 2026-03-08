@@ -3,6 +3,7 @@
 LiveSafe is a proactive, data-driven navigation and safety platform designed to reinforce security and prioritize a secure world for everyone. Built with a safety-first philosophy, this mobile app empowers individuals by shifting the focus from reactive emergency responses to proactive prevention.
 
 🌐 **Demo Website:** [https://live-safe.vercel.app/](https://live-safe.vercel.app/)
+video link:  https://youtu.be/u_k8Q33XKGU
 
 ---
 
@@ -81,4 +82,4 @@ Contributions are welcome! If you'd like to improve LiveSafe, please:
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
 
-video link:  https://youtu.be/u_k8Q33XKGU
+
